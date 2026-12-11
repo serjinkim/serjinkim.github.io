@@ -51,8 +51,6 @@ cv:
         location: Cambridge, MA
         start_date: 2026
         summary: "Advisor: [Prof. Maryam Farboodi](https://sites.google.com/site/maryamfarboodi/)"
-        highlights:
-          - "Research on AI's influence on financial decision-making"
 
       - company: Causality Lab, SNU Graduate School of Data Science
         position: Undergraduate Researcher
