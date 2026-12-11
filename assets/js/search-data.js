@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "A growing collection of your cool projects.",
+          description: "Mostly from my GitHub, from class projects to passion projects.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -65,6 +65,16 @@ ninja.data = [{
           description: "A data-driven exploration of Formula 1 — coming soon",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
+            },},{id: "projects-when-does-a-wider-prior-help-a-causal-pfn",
+          title: 'When Does a Wider Prior Help a Causal PFN?',
+          description: "How widening the simulation prior affects causal prior-data fitted networks, checked against exact Bayes estimators",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/cfm_priors/";
+            },},{id: "projects-shrinking-the-cross-section-replicated",
+          title: 'Shrinking the Cross-Section, Replicated',
+          description: "A replication and out-of-sample extension of Kozak, Nagel, and Santosh (JFE, 2020)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/scs_replication/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',
