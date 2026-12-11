@@ -3,7 +3,7 @@ layout: page
 title: Why do CEOs get fired?
 description: A machine learning study predicting forced CEO turnover using US firm and executive data (1992–2022)
 img:
-importance: 1
+importance: 3
 category: research
 github: https://github.com/serjinkim/ceo-turnover-ml
 ---

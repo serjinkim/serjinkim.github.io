@@ -27,7 +27,7 @@ cv:
       - institution: Seoul National University
         location: Seoul, South Korea
         url: https://en.snu.ac.kr/
-        studyType: "B.A. in Economics (Minor in Financial Economics)"
+        studyType: "B.A. in Economics and Financial Mathematics"
         start_date: 2022
         end_date: 2026
         highlights:
@@ -46,6 +46,14 @@ cv:
           - "Salutatorian (Humanities Division)"
 
     Research Experience:
+      - company: MIT Sloan School of Management
+        position: Research Assistant
+        location: Cambridge, MA
+        start_date: 2026
+        summary: "Advisor: [Prof. Maryam Farboodi](https://sites.google.com/site/maryamfarboodi/)"
+        highlights:
+          - "Research on AI's influence on financial decision-making"
+
       - company: Causality Lab, SNU Graduate School of Data Science
         position: Undergraduate Researcher
         location: Seoul, South Korea
